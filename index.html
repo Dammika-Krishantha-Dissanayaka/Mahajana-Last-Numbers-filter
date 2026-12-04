@@ -308,10 +308,11 @@ button:disabled { opacity:.55; cursor:default; }
   .live-search .btn { padding-inline:8px; }
 }
 
-.result-wheel { margin:0 0 10px; padding:8px 12px; border:1px solid #3b537d; background:#111f3b; border-radius:12px; }
-.result-wheel summary { color:#dceaff; cursor:pointer; font-weight:700; font-size:14px; }
+.result-wheel { position:relative; margin:0 0 10px; padding:8px 12px; border:1px solid #3b537d; background:#111f3b; border-radius:12px; }
+.result-wheel summary { min-height:34px; padding-inline-end:74px; color:#dceaff; cursor:pointer; font-weight:700; font-size:14px; }
+.wheel-reset { position:absolute; inset-block-start:5px; inset-inline-end:9px; min-height:32px; padding:3px 9px; font-size:12px; }
 .result-wheel-viewport {
-  --wheel-row:48px; position:relative; height:calc(var(--wheel-row) * 3);
+  --wheel-row:48px; position:relative; box-sizing:content-box; height:calc(var(--wheel-row) * 5);
   margin-top:6px; border:1px solid #3b537d; border-radius:10px;
   background:#0a1530; overflow:hidden;
 }
@@ -319,17 +320,18 @@ button:disabled { opacity:.55; cursor:default; }
   height:100%; overflow-y:auto; scroll-snap-type:y mandatory; overscroll-behavior-y:contain;
   scrollbar-width:thin; scrollbar-color:#6685b6 transparent;
 }
-.result-wheel-track { padding-block:var(--wheel-row); }
+.result-wheel-track { padding-block:calc(var(--wheel-row) * 2); }
 .result-wheel-row {
   height:var(--wheel-row); display:grid; align-items:center; grid-template-columns:1fr 1fr 1fr;
   scroll-snap-align:center; padding-inline:9px; color:#aec1dd;
 }
 .result-wheel-row time { font-size:clamp(10px,2.8vw,13px); white-space:nowrap; font-variant-numeric:tabular-nums; }
-.result-wheel-row strong { text-align:center; font:700 20px/1 Poppins,sans-serif; }
+.result-wheel-row strong { text-align:center; font:700 16px/1 Poppins,sans-serif; }
+.result-wheel-row.wheel-neighbor strong { font-size:26px; }
 .result-wheel-row[aria-current="true"] { color:#f4d491; }
 .result-wheel-row[aria-current="true"] strong { font-size:38px; }
 .result-wheel-guide {
-  position:absolute; z-index:0; inset-inline:0; top:var(--wheel-row); height:var(--wheel-row);
+  position:absolute; z-index:0; inset-inline:0; top:calc(var(--wheel-row) * 2); height:var(--wheel-row);
   border-block:1px solid #5d78a5; background:#8db6ff18; pointer-events:none;
 }
 .result-wheel-scroll:focus-visible { outline:2px solid #f4d491; outline-offset:-2px; }
@@ -459,6 +461,7 @@ button:disabled { opacity:.55; cursor:default; }
   </details>
   <details class="result-wheel" open>
     <summary id="resultWheelLabel">පසුගිය අග ඉලක්කම් දෙක</summary>
+    <button type="button" class="btn wheel-reset" id="resultWheelReset" aria-label="අලුත්ම ප්‍රතිඵලයට ආපසු යන්න" hidden>Reset</button>
     <div class="result-wheel-viewport" id="resultWheelViewport" hidden>
       <div class="result-wheel-guide" aria-hidden="true"></div>
       <div class="result-wheel-scroll" id="resultWheel" tabindex="0" role="region"
@@ -971,8 +974,14 @@ const wheelTrack = $("resultWheelTrack");
 function selectWheelRow(index) {
  const row = wheelTrack.children[index];
  if (!row || index === wheelSelected) return;
- wheelTrack.children[wheelSelected]?.removeAttribute("aria-current");
+ if (wheelSelected >= 0) {
+  wheelTrack.children[wheelSelected]?.removeAttribute("aria-current");
+  wheelTrack.children[wheelSelected - 1]?.classList.remove("wheel-neighbor");
+  wheelTrack.children[wheelSelected + 1]?.classList.remove("wheel-neighbor");
+ }
  row.setAttribute("aria-current","true");
+ wheelTrack.children[index - 1]?.classList.add("wheel-neighbor");
+ wheelTrack.children[index + 1]?.classList.add("wheel-neighbor");
  wheelSelected = index;
 }
 function renderResultWheel(data) {
@@ -982,12 +991,17 @@ function renderResultWheel(data) {
   return `<div class="result-wheel-row"><time datetime="${date}">${date}</time><strong>${suffix2(row.fullNumber)}</strong></div>`;
  }).join("");
  $("resultWheelViewport").hidden = !entries.length;
+ $("resultWheelReset").hidden = entries.length < 2;
  $("resultWheelEmpty").hidden = Boolean(entries.length);
  $("resultWheelHelp").hidden = entries.length < 2;
  wheelSelected = -1;
  wheel.scrollTop = 0;
  selectWheelRow(0);
 }
+$("resultWheelReset").addEventListener("click", () => {
+ wheel.scrollTo({top:0, behavior:"instant"});
+ selectWheelRow(0);
+});
 wheel.addEventListener("scroll", () => {
  if (wheelFrame) return;
  wheelFrame = requestAnimationFrame(() => {
