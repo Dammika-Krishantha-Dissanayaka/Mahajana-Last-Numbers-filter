@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>මහජන සම්පත | ප්‍රතිඵල හා විශ්ලේෂණය</title>
-<meta name="theme-color" content="#0b1418">
+<meta name="theme-color" content="#080f24">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -154,34 +154,16 @@ canvas{max-height:300px}
 @media(max-width:600px){.date-full-search-row{align-items:stretch}.date-full-search-row label{width:100%}.date-full-search-row input[type=date],.date-full-search-row button{width:100%;min-width:0}.fullnumber-date-result{flex-direction:column;align-items:flex-start}.fullnumber-date-result .full-number-value{font-size:28px}}
 @media(max-width:600px){body{padding:10px}.header{padding:15px;flex-wrap:wrap}.header h1{font-size:19px}.logo{width:48px;height:48px}.header>div:last-child{width:100%;margin-left:0!important;text-align:left!important}.stats{grid-template-columns:repeat(2,1fr)}.controls{border-radius:18px}.compare{grid-template-columns:1fr}.compare>div:nth-child(2){display:none}.two{grid-template-columns:1fr}.tabs{overflow:auto}.tab{white-space:nowrap;padding:10px 14px}}
 
-.market-tab{background:linear-gradient(135deg,rgba(101,230,173,.10),rgba(77,163,255,.10))}
-.market-hero{border-radius:24px;padding:20px 22px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;background:radial-gradient(circle at 85% 20%,rgba(77,163,255,.18),transparent 35%),linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.025))}
-.market-kicker{font:700 10px Poppins,sans-serif;letter-spacing:1.5px;color:#65e6ad;margin-bottom:5px}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#65e6ad;box-shadow:0 0 12px #65e6ad;margin-right:6px}
-.market-hero h2{font-size:23px;margin:0}.market-hero p{color:var(--muted);font-size:12px;margin-top:5px}.market-stat{text-align:right}.market-stat span,.market-mini span{display:block;color:#71859b;font:700 10px Poppins,sans-serif;letter-spacing:1px}.market-stat strong{display:block;font:800 30px Poppins,sans-serif;color:#65e6ad;margin-top:2px}
-.market-toolbar{border-radius:20px;padding:11px 14px;margin-bottom:12px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}.market-group{display:flex;align-items:center;gap:6px}.market-label{font:700 10px Poppins,sans-serif;color:#71859b;letter-spacing:1px;margin-right:4px}.market-btn{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);color:#91a5ba;border-radius:10px;padding:7px 12px;font:700 12px Poppins,sans-serif}.market-btn.active{background:rgba(77,163,255,.18);border-color:rgba(77,163,255,.42);color:#fff}.market-indicator{margin-left:auto;color:#8fa4bb;font-size:11px;display:flex;gap:7px;align-items:center}.indicator-line{width:18px;height:2px;background:#4da3ff;display:inline-block}.indicator-ma{width:18px;height:2px;background:#ffd166;display:inline-block;margin-left:8px}
-.market-grid{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:12px;margin-bottom:12px}.market-chart-card{border-radius:24px;padding:15px;min-width:0}.market-chart-head{display:flex;justify-content:space-between;align-items:center;padding:2px 3px 10px}.market-chart-head h3{font:800 13px Poppins,sans-serif;letter-spacing:.5px}.market-chart-head span{font-size:10px;color:#71859b}.market-price{font:800 25px Poppins,sans-serif;color:#ffd166}.candle-wrap{border-radius:18px;background:linear-gradient(180deg,rgba(0,0,0,.16),rgba(0,0,0,.05));overflow:hidden}.market-side{display:grid;grid-template-columns:1fr 1fr;gap:9px}.market-mini{border-radius:18px;padding:14px;min-height:82px;display:flex;flex-direction:column;justify-content:center}.market-mini strong{font:800 21px Poppins,sans-serif;margin-top:4px;color:#edf5ff}
-.market-table{border-radius:20px;padding:14px}.market-table-title{font:800 13px Poppins,sans-serif;margin-bottom:9px}.market-table-title span{float:right;color:#71859b;font-size:10px;font-weight:500}.candle-row{display:grid;grid-template-columns:1.5fr repeat(5,1fr);gap:8px;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.045);font-size:11px;align-items:center}.candle-row.header{color:#71859b;font:700 9px Poppins,sans-serif;letter-spacing:.8px}.candle-row:last-child{border-bottom:0}.candle-up{color:#65e6ad;font-weight:800}.candle-down{color:#ff6b6b;font-weight:800}
-@media(max-width:900px){.market-grid{grid-template-columns:1fr}.market-side{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){.market-hero{align-items:flex-start;gap:10px}.market-stat strong{font-size:22px}.market-side{grid-template-columns:repeat(2,1fr)}.market-table{overflow:auto}.candle-row{min-width:600px}.market-table-title span{float:none;display:block;margin-top:3px}}
-
-
-.market-zoom{display:flex;align-items:center;gap:5px;margin-left:auto}
-.market-zoom .market-btn{min-width:36px;padding:7px 10px}
-#candleCanvasWrap{position:relative;cursor:grab;user-select:none}
-#candleCanvasWrap.dragging{cursor:grabbing}
-.chart-hint{position:absolute;right:12px;bottom:8px;padding:5px 9px;border-radius:9px;background:rgba(3,10,20,.72);border:1px solid rgba(255,255,255,.07);color:#71859b;font:500 9px Poppins,sans-serif;pointer-events:none}
-@media(max-width:600px){.chart-hint{display:none}.market-zoom{width:100%;margin-left:0}.market-zoom .market-btn{flex:1}}
-
-
 /* Dashboard layout and interactive controls */
 :root {
   color-scheme: dark;
-  --bg1:#0b1418; --bg2:#0e1b20; --card:#142329; --surface:#101d23;
-  --line:#2d414a; --text:#eef5f2; --muted:#aec1c6;
+  --bg1:#080f24; --bg2:#0d1832; --card:#14213e; --surface:#101b35;
+  --line:#30456d; --text:#f1f5ff; --muted:#b8c7e8;
   --blue:#83c8f3; --green:#83e6c1; --gold:#f4d491;
 }
 body {
   padding:0 24px; line-height:1.6;
-  background:radial-gradient(ellipse at 80% 0%, #17363b 0, transparent 36rem),var(--bg1);
+  background:radial-gradient(ellipse at 80% 0%, #1b3260 0, transparent 36rem),var(--bg1);
 }
 .container { width:min(1240px,100%); }
 .glass { backdrop-filter:none; -webkit-backdrop-filter:none; box-shadow:none; }
@@ -240,9 +222,9 @@ body {
 .controls label,.field-label { display:grid; gap:4px; color:var(--muted); font-size:12px; font-weight:700; margin:0; }
 input[type=date],input[type=text] { min-width:0; min-height:42px; border-radius:9px; background:#0d1a20; color:var(--text); border-color:#49606c; }
 input::placeholder { color:#9eb0b6; }
-.range-btn,.btn,.market-btn { min-height:38px; border-radius:8px; background:#22363e; border:1px solid #526971; color:#eff7f5; }
-.range-btn:hover,.btn:hover,.market-btn:hover { transform:none; background:#304b56; color:#fff; }
-.range-btn.active,.market-btn.active { background:#214b47; border-color:#77bfa8; color:#eafff6; }
+.range-btn,.btn { min-height:38px; border-radius:8px; background:#22363e; border:1px solid #526971; color:#eff7f5; }
+.range-btn:hover,.btn:hover { transform:none; background:#304b56; color:#fff; }
+.range-btn.active { background:#214b47; border-color:#77bfa8; color:#eafff6; }
 .btn-primary,.btn-green { background:var(--green); border-color:var(--green); color:#142825; }
 .btn-primary:hover,.btn-green:hover { background:#aff2d9; border-color:#aff2d9; color:#142825; }
 button:disabled { opacity:.55; cursor:default; }
@@ -270,13 +252,8 @@ button:disabled { opacity:.55; cursor:default; }
 .result { padding:11px 13px; border-radius:10px; background:var(--surface); border-color:var(--line); gap:9px; }
 .result .big { font-family:Poppins,'Noto Sans Sinhala',sans-serif; color:var(--text); overflow-wrap:anywhere; }
 .result .date-pink { color:var(--muted); font-size:13px; font-weight:600; }
-.pager { margin-top:10px; justify-content:space-between; }
-.pager span { color:var(--muted); font-size:12px; }
 .heat .cell { border:0; color:#fff; text-shadow:0 1px 2px #000,0 0 4px #000; }
 .heat .cell:focus-visible { z-index:1; }
-.market-hero,.market-toolbar,.market-chart-card,.market-table,.market-mini { border-radius:14px; }
-.market-stat span,.market-mini span,.market-label,.market-chart-head span,.candle-row.header,.chart-hint { color:var(--muted); }
-.candle-wrap canvas { max-height:none; }
 .footer { padding:20px 0; color:var(--muted); font-size:11px; border-top:1px solid var(--line); margin-top:22px; text-align:left; }
 .footer a { color:var(--blue); }
 .global-error { padding:13px 15px; border-radius:12px; background:#35242a; color:#ffc4c4; border:1px solid #81525b; margin-bottom:14px; }
@@ -297,9 +274,39 @@ button:disabled { opacity:.55; cursor:default; }
   #dataInfo { margin-inline-start:0; width:100%; }
   .custom-dates label { min-width:0; flex:1 1 120px; }
   .searchbar { flex-wrap:wrap; }
-  .market-indicator { margin-left:0; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
+
+.hero { padding:18px 0 13px; }
+.hero h1 { font-size:clamp(24px,3vw,38px); }
+.latest-card { background:linear-gradient(140deg,#20375e,#15213d); border-color:#3b537d; padding:10px 15px; }
+.latest-value { font-size:clamp(23px,3vw,34px); margin:1px 0; }
+.controls { margin-bottom:10px; padding:10px 12px; }
+.search-options { margin-bottom:8px; }
+.search-options summary { color:var(--blue); cursor:pointer; width:fit-content; padding:4px 1px; }
+.search-options[open] summary { margin-bottom:8px; }
+.live-search {
+  position:sticky; top:58px; z-index:1; margin-bottom:6px;
+  display:grid; grid-template-columns:minmax(0,1fr) auto auto;
+  background:#152545; border-color:#5274ac; box-shadow:0 4px 12px #050a1980;
+}
+#searchInput {
+  width:100%; border:2px solid #87b3ff; background:#0a1530; color:#fff;
+  font-size:18px; font-weight:700; letter-spacing:.04em;
+}
+#searchInput:focus { border-color:#f4d491; box-shadow:0 0 0 3px #f4d49140; }
+.search-matches { padding:2px 2px 6px; color:var(--muted); font-size:13px; }
+.search-matches strong { color:var(--text); }
+#searchResults { overflow:visible; max-height:none; }
+#searchResults .result { content-visibility:auto; contain-intrinsic-size:auto 72px; }
+@media(max-width:600px) {
+  .hero { gap:8px; padding:10px 0; }
+  .hero p { display:none; }
+  .latest-card { padding:7px 10px; }
+  .latest-value { margin:0; }
+  .live-search { padding:8px; gap:5px; }
+  .live-search .btn { padding-inline:8px; }
+}
 </style>
 </head>
 
@@ -328,12 +335,10 @@ button:disabled { opacity:.55; cursor:default; }
 </section>
 
 <nav class="tabs" aria-label="පැනලයේ කොටස්">
-  <button type="button" class="tab active" data-tab="overview" aria-current="true" aria-controls="tab-overview"><i class="fas fa-home" aria-hidden="true"></i> සාරාංශය</button>
-  <button type="button" class="tab" data-tab="search" aria-controls="tab-search"><i class="fas fa-search" aria-hidden="true"></i> ප්‍රතිඵල සෙවීම</button>
+  <button type="button" class="tab active" data-tab="search" aria-current="true" aria-controls="tab-search"><i class="fas fa-search" aria-hidden="true"></i> ප්‍රතිඵල සෙවීම</button>
+  <button type="button" class="tab" data-tab="overview" aria-controls="tab-overview"><i class="fas fa-home" aria-hidden="true"></i> සාරාංශය</button>
   <button type="button" class="tab" data-tab="analytics" aria-controls="tab-analytics"><i class="fas fa-chart-pie" aria-hidden="true"></i> විශ්ලේෂණය</button>
-  <button type="button" class="tab" data-tab="numbers" aria-controls="tab-numbers"><i class="fas fa-hashtag" aria-hidden="true"></i> අංක විමසුම</button>
   <button type="button" class="tab" data-tab="patterns" aria-controls="tab-patterns"><i class="fas fa-project-diagram" aria-hidden="true"></i> අංක රටා</button>
-  <button type="button" class="tab" data-tab="market" aria-controls="tab-market"><i class="fas fa-chart-line" aria-hidden="true"></i> Candle ප්‍රස්තාරය</button>
 </nav>
 
 <section class="controls glass" aria-labelledby="rangeHeading">
@@ -372,7 +377,7 @@ button:disabled { opacity:.55; cursor:default; }
 
 <main id="app" tabindex="-1" style="display:none">
 
-<section class="tab-content active" id="tab-overview">
+<section class="tab-content" id="tab-overview">
   <h2 class="panel-title">කාල සීමාවේ සාරාංශය</h2>
   <div class="stats">
     <div class="stat glass"><div class="icon"><i class="fas fa-database"></i></div><div class="value" id="sDraws">0</div><div class="label">ප්‍රතිඵල ගණන</div></div>
@@ -399,8 +404,10 @@ button:disabled { opacity:.55; cursor:default; }
   </div>
 </section>
 
-<section class="tab-content" id="tab-search">
+<section class="tab-content active" id="tab-search">
 
+  <details class="search-options">
+    <summary>දිනය අනුව ප්‍රතිඵල සොයන්න</summary>
   <div class="result-period-card glass" id="resultPeriodCard">
     <div class="result-period-icon"><i class="fas fa-database"></i></div>
     <div class="result-period-content">
@@ -408,12 +415,6 @@ button:disabled { opacity:.55; cursor:default; }
       <div class="result-period-text" id="resultPeriodText">ප්‍රතිපල දත්ත පූරණය වෙමින්...</div>
     </div>
     <div class="result-period-badge" id="resultPeriodDays">-- දින</div>
-  </div>
-
-  <div class="searchbar glass">
-    <label class="field-label">ජය අංකයේ අග ඉලක්කම්<input id="searchInput" type="text" inputmode="numeric" maxlength="2" placeholder="උදා. 7 හෝ 27"></label>
-    <button class="btn btn-primary" id="searchBtn"><i class="fas fa-search"></i> සොයන්න</button>
-    <button class="btn" id="clearSearch" aria-label="සෙවුම හිස් කරන්න"><i class="fas fa-times" aria-hidden="true"></i></button>
   </div>
 
   <div class="card glass date-full-search-card">
@@ -428,15 +429,14 @@ button:disabled { opacity:.55; cursor:default; }
     <div id="fullNumberDateSearchResult" style="margin-top:14px"></div>
   </div>
 
-  <div class="card glass">
-    <h2><i class="fas fa-list"></i> ප්‍රතිඵල <span class="badge" id="resultCount">0</span></h2><div class="mini" style="margin-bottom:10px">සෙවීමට අවැසි අංකය ටයිප් කල සැණින් ඔබ ඉහතින් තෝරා ඇති කාල සීමව ඇතුලත ඇති එම අංකය ඇදුණු දිනය, වාරය, හා එම අංකය ක්ෂණිකව පෙරා පෙන්වන ප්‍රභල සෙවුම් යන්ත්‍රයකි.</div>
-    <div id="searchResults" class="result-list"></div>
-    <nav class="pager" id="searchPager" aria-label="සෙවුම් ප්‍රතිඵල පිටු" hidden>
-      <button type="button" class="btn" id="searchPrev">පෙර පිටුව</button>
-      <span id="searchPageInfo" role="status"></span>
-      <button type="button" class="btn" id="searchNext">ඊළඟ පිටුව</button>
-    </nav>
+  </details>
+  <div class="searchbar glass live-search">
+    <label class="field-label">ජය අංකයේ අග ඉලක්කම්<input id="searchInput" type="text" inputmode="numeric" maxlength="2" placeholder="උදා. 7 හෝ 27"></label>
+    <button class="btn btn-primary" id="searchBtn"><i class="fas fa-search"></i> සොයන්න</button>
+    <button class="btn" id="clearSearch" aria-label="සෙවුම හිස් කරන්න"><i class="fas fa-times" aria-hidden="true"></i></button>
   </div>
+  <div class="search-matches" role="status">ප්‍රතිඵල <strong id="resultCount">0</strong></div>
+  <div id="searchResults" class="result-list"></div>
 </section>
 
 <section class="tab-content" id="tab-analytics">
@@ -455,27 +455,6 @@ button:disabled { opacity:.55; cursor:default; }
   </div>
 </section>
 
-<section class="tab-content" id="tab-numbers">
-  <div class="card glass">
-    <h2><i class="fas fa-search-plus"></i>අංකයක් විමර්ෂණය</h2>
-    <div class="searchbar" style="margin-bottom:12px">
-      <input id="numberExplorerInput" aria-label="විමසන අංකය" type="text" inputmode="numeric" maxlength="2" placeholder="00–99">
-      <button class="btn btn-primary" id="exploreBtn"><i class="fas fa-magnifying-glass"></i> බලන්න</button>
-    </div>
-    <div id="numberExplorer"></div>
-  </div>
-  <div class="card glass feedback">
-    <h2><i class="fas fa-balance-scale"></i> අංක සැසදුම</h2>
-    <div class="compare">
-      <div class="comparebox"><input id="compareA" aria-label="පළමු අංකය" type="text" inputmode="numeric" maxlength="2" value="27"></div>
-      <div style="font-size:22px;color:var(--gold)">VS</div>
-      <div class="comparebox"><input id="compareB" aria-label="දෙවැනි අංකය" type="text" inputmode="numeric" maxlength="2" value="72"></div>
-    </div>
-    <button class="btn btn-primary" id="compareBtn" style="width:100%;margin-top:12px">සසඳන්න</button>
-    <div id="compareResult" style="margin-top:12px"></div>
-  </div>
-</section>
-
 <section class="tab-content" id="tab-patterns">
   <div class="grid">
     <div class="card glass"><h2><i class="fas fa-clock"></i> නොඇදුනු අංක නොඇදුනු කාලය</h2><div id="gapList" class="list"></div></div>
@@ -487,56 +466,6 @@ button:disabled { opacity:.55; cursor:default; }
   </div>
 </section>
 
-
-<section class="tab-content" id="tab-market">
-  <div class="market-hero glass">
-    <div><h2>ඉතිහාසගත අංකවල Candle ප්‍රස්තාරය</h2>
-      <p>එක් කාණ්ඩයක අග අංක දෙකේ මුල්, උපරිම, අවම සහ අවසන් අගයන්.</p>
-    </div>
-    <div class="market-stat"><span>LAST CLOSE</span><strong id="candleLastClose">--</strong></div>
-  </div>
-  <div class="market-toolbar glass">
-    <div class="market-group"><span class="market-label">CANDLE SIZE</span>
-      <button class="market-btn active" data-candle-window="7">7</button>
-      <button class="market-btn" data-candle-window="14">14</button>
-      <button class="market-btn" data-candle-window="30">30</button>
-      <button class="market-btn" data-candle-window="60">60</button>
-    </div>
-    <div class="market-group"><span class="market-label">VIEW</span>
-      <button class="market-btn active" id="candleViewAll">All</button>
-      <button class="market-btn" id="candleViewRecent">Recent</button>
-    </div>
-    <div class="market-indicator"><span class="indicator-line"></span> Close <span class="indicator-ma"></span> MA7</div>
-    <div class="market-zoom">
-      <span class="market-label">ZOOM</span>
-      <button class="market-btn" id="candleZoomOut" title="Zoom out">−</button>
-      <button class="market-btn" id="candleZoomReset">100%</button>
-      <button class="market-btn" id="candleZoomIn" title="Zoom in">+</button>
-    </div>
-  </div>
-  <div class="market-grid">
-    <div class="market-chart-card glass">
-      <div class="market-chart-head"><div><h3>MAHAJANA / 00–99</h3><span id="candleMeta">Historical OHLC • grouped draws</span></div><div class="market-price" id="candlePrice">--</div></div>
-      <div class="candle-wrap" id="candleCanvasWrap">
-        <canvas id="candleChart" height="420"></canvas>
-        <div class="chart-hint">🖱️ Mouse wheel = Zoom • Drag = Move • Double-click = Reset</div>
-      </div>
-    </div>
-    <div class="market-side">
-      <div class="market-mini glass"><span>OPEN</span><strong id="candleOpen">--</strong></div>
-      <div class="market-mini glass"><span>HIGH</span><strong id="candleHigh">--</strong></div>
-      <div class="market-mini glass"><span>LOW</span><strong id="candleLow">--</strong></div>
-      <div class="market-mini glass"><span>CLOSE</span><strong id="candleClose">--</strong></div>
-      <div class="market-mini glass"><span>GROUPS</span><strong id="candleGroups">--</strong></div>
-      <div class="market-mini glass"><span>AVG CLOSE</span><strong id="candleAvg">--</strong></div>
-    </div>
-  </div>
-  <div class="market-table glass">
-    <div class="market-table-title">Recent Candle Data <span>OHLC • grouped historical results</span></div>
-    <div id="candleTable"></div>
-  </div>
-  <div class="note market-note"><b>⚠️ Important:</b> Candle, MA, Open/High/Low/Close values සහ indicators historical visualization සඳහා පමණි. ඒවා future lottery result එකක් predict කරන signal එකක් නොවේ.</div>
-</section>
 
 </main>
 
@@ -565,8 +494,6 @@ let currentRange="all";
 let customStart=null,customEnd=null;
 let trendChart=null;
 let loadRequest=0;
-let searchPage=1;
-const resultsPerPage=24;
 
 const $=id=>document.getElementById(id);
 
@@ -655,7 +582,6 @@ async function fetchData(mode="all"){
   allDocs.sort((a,b)=>(b.date?.getTime()||0)-(a.date?.getTime()||0));
    renderResultPeriodInfo(allDocs);
   $("dataInfo").textContent=`ප්‍රතිඵල ${allDocs.length.toLocaleString()}`;
-  searchPage=1;
   renderAll();
   $("loading").style.display="none";
   $("app").style.display="block";
@@ -781,10 +707,10 @@ function renderHeatmap(s){
  }
  $("heatmap").innerHTML=h;
  document.querySelectorAll(".heat .cell").forEach(cell=>cell.addEventListener("click",()=>{
-  const input=$("numberExplorerInput");
+  const input=$("searchInput");
   input.value=cell.dataset.num;
-  document.querySelector('.tab[data-tab="numbers"]').click();
-  explore(input.value);
+  document.querySelector('.tab[data-tab="search"]').click();
+  renderSearch();
   input.focus();
  }));
 }
@@ -899,14 +825,7 @@ function renderSearch(){
  const data=activeData();
  const filtered=rawTerm?data.filter(x=>(searchDigits===1?suffix1(x.fullNumber):suffix2(x.fullNumber))===searchValue):data;
  $("resultCount").textContent=filtered.length.toLocaleString();
- const pages=Math.max(1,Math.ceil(filtered.length/resultsPerPage));
- searchPage=Math.max(1,Math.min(searchPage,pages));
- const offset=(searchPage-1)*resultsPerPage;
- $("searchPager").hidden=pages<2;
- $("searchPageInfo").textContent=`${searchPage} / ${pages} පිටු`;
- $("searchPrev").disabled=searchPage===1;
- $("searchNext").disabled=searchPage===pages;
- $("searchResults").innerHTML=filtered.length?filtered.slice(offset,offset+resultsPerPage).map(x=>`
+ $("searchResults").innerHTML=filtered.length?filtered.map(x=>`
  <div class="result">
   <div>
    <div class="big"># ${term ? highlightSuffix(x.fullNumber, searchDigits, true) : highlightLast2(x.fullNumber)}</div>
@@ -975,59 +894,6 @@ async function searchFullNumberByDate(){
 }
 
 /* =========================
-   NUMBER EXPLORER
-   ========================= */
-function numberInfo(num,data,s){
- num=Number(num);if(!Number.isInteger(num)||num<0||num>99)return null;
- const arr=s.positions[num].filter(x=>x.date).sort((a,b)=>b.date-a.date);
- const latest=data.filter(x=>x.date).sort((a,b)=>b.date-a.date)[0]?.date;
- let avg=null,maxGap=0;
- const dates=arr.map(x=>x.date).sort((a,b)=>a-b);
- const gaps=[];
- for(let i=1;i<dates.length;i++)gaps.push(Math.round((dates[i]-dates[i-1])/86400000));
- if(gaps.length){avg=gaps.reduce((a,b)=>a+b,0)/gaps.length;maxGap=Math.max(...gaps)}
- const current=arr.length&&latest?Math.max(0,Math.round((latest-arr[0].date)/86400000)):data.length;
- return {num,freq:s.freq2[num],last:arr[0]?.date||null,current,avg,maxGap,dates,arr};
-}
-function explore(v){
- const n=String(v).replace(/\D/g,"");if(n==="")return;
- const info=numberInfo(n.slice(-2),activeData(),stats(activeData()));
- if(!info){$("numberExplorer").innerHTML=`<div class="empty">00–99 අතර අංකයක් දෙන්න.</div>`;return}
- $("numberExplorer").innerHTML=`
- <div class="stats" style="margin-top:12px">
-  <div class="stat glass"><div class="label">Number</div><div class="value">${pad2(info.num)}</div></div>
-  <div class="stat glass"><div class="label">Frequency</div><div class="value">${info.freq}</div></div>
-  <div class="stat glass"><div class="label">Current gap</div><div class="value">${info.current}d</div></div>
-  <div class="stat glass"><div class="label">Average gap</div><div class="value">${info.avg?info.avg.toFixed(1):"—"}</div></div>
-  <div class="stat glass"><div class="label">Longest gap</div><div class="value">${info.maxGap||"—"}</div></div>
- </div>
- <div class="card glass">
-  <h2><i class="fas fa-timeline"></i> ${pad2(info.num)} — Appearance Timeline</h2>
-  <div class="result-list">${info.arr.slice(0,100).map(x=>`<div class="result">
-  <div>
-   <div class="big"># ${highlightLast2(x.fullNumber)}</div>
-   <div style="margin-top:5px"><span class="date-pink">📅 ${niceDate(x.date)}</span><span style="color:#ffd166;font-size:13px;font-weight:700"> • ${esc(x.numberId || "—")}</span></div>
-  </div>
- </div>`).join("")||`<div class="empty">මෙම range එකේ මෙම අංකය හමු නොවීය.</div>`}</div>
- </div>`;
-}
-function compareNumbers(){
- const A=$("compareA").value.replace(/\D/g,"").slice(-2),B=$("compareB").value.replace(/\D/g,"").slice(-2);
- const data=activeData(),s=stats(data),a=numberInfo(A,data,s),b=numberInfo(B,data,s);
- if(!a||!b){$("compareResult").innerHTML=`<div class="error">අංක දෙකම 00–99 අතර විය යුතුයි.</div>`;return}
- const line=(l,x,y)=>`<div class="compareline"><span>${l}</span><b>${x}</b><b>${y}</b></div>`;
- $("compareResult").innerHTML=`
- <div class="comparebox">
-  ${line("Frequency",a.freq,b.freq)}
-  ${line("Current gap (days)",a.current,b.current)}
-  ${line("Average gap",a.avg?a.avg.toFixed(1):"—",b.avg?b.avg.toFixed(1):"—")}
-  ${line("Longest gap",a.maxGap||"—",b.maxGap||"—")}
-  ${line("Last seen",a.last?niceDate(a.last):"—",b.last?niceDate(b.last):"—")}
- </div>
- <div class="note">මෙය historical comparison එකක් පමණි; අංකයක score එකක් හෝ future probability එකක් නොවේ.</div>`;
-}
-
-/* =========================
    RANGE / UI
    ========================= */
 async function applyRange(mode){
@@ -1059,9 +925,7 @@ async function applyCustom(event){
 }
 function renderAll(){
  const data=activeData(),s=stats(data);
- renderOverview(data,s);renderHeatmap(s);renderAnalytics(data,s);renderPatterns(data,s);renderSearch();if($("tab-market")?.classList.contains("active"))setTimeout(drawCandleMarket,40);
- const explorer=$("numberExplorerInput").value.trim();if(explorer)explore(explorer);
- const a=$("compareA").value,b=$("compareB").value;if(a&&b)compareNumbers();
+ renderOverview(data,s);renderHeatmap(s);renderAnalytics(data,s);renderPatterns(data,s);renderSearch();
 }
 
 /* =========================
@@ -1077,102 +941,6 @@ async function logView(){
 }
 
 
-let candleWindow=7,candleRecentOnly=false;
-function candleGroups(data,size){
- const sorted=[...data].filter(x=>x.date&&/^\d{1,2}$/.test(suffix2(x.fullNumber))).sort((a,b)=>a.date-b.date),groups=[];
- for(let i=0;i<sorted.length;i+=size){const a=sorted.slice(i,i+size);if(!a.length)continue;const v=a.map(x=>Number(suffix2(x.fullNumber)));groups.push({start:a[0].date,end:a[a.length-1].date,open:v[0],high:Math.max(...v),low:Math.min(...v),close:v[v.length-1],count:a.length})}return groups;
-}
-function candleMA(groups,p=7){return groups.map((g,i)=>{const a=groups.slice(Math.max(0,i-p+1),i+1).map(x=>x.close);return a.reduce((s,v)=>s+v,0)/a.length})}
-let candleZoom=1,candlePan=0;
-function drawCandleMarket(){
- const c=$("candleChart"),wrap=$("candleCanvasWrap");if(!c)return;
- const dpr=devicePixelRatio||1,w=Math.round(wrap.getBoundingClientRect().width),h=420;
- if(!w)return;
- const groups=candleGroups(activeData(),candleWindow);
- const maxVisible=Math.max(8,Math.floor(70/candleZoom));
- const total=groups.length;
- let visibleCount=Math.min(total,maxVisible);
- let endIndex=Math.max(0,Math.min(total,total-1-candlePan));
- let startIndex=Math.max(0,endIndex-visibleCount+1);
- if(startIndex>endIndex){startIndex=0;endIndex=Math.min(total-1,visibleCount-1)}
- const vis=groups.slice(startIndex,endIndex+1);
- c.width=w*dpr;c.height=h*dpr;c.style.width=w+"px";c.style.height=h+"px";
- const ctx=c.getContext("2d");ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
- if(!vis.length){
-  ctx.fillStyle="#aec1c6";ctx.font="13px sans-serif";ctx.fillText("දත්ත නොමැත.",20,40);
-  for(const id of ["candleLastClose","candlePrice","candleOpen","candleHigh","candleLow","candleClose","candleGroups","candleAvg"]){
-   $(id).textContent="—";
-  }
-  $("candleMeta").textContent="මෙම කාල සීමාවේ දත්ත නොමැත";
-  $("candleTable").textContent="";
-  return;
- }
- const pad={l:42,r:18,t:18,b:38},cw=w-pad.l-pad.r,ch=h-pad.t-pad.b;
- const vals=vis.flatMap(x=>[x.high,x.low]);let mn=Math.max(0,Math.floor(Math.min(...vals)/5)*5-5),mx=Math.min(99,Math.ceil(Math.max(...vals)/5)*5+5);if(mx<=mn)mx=mn+10;
- const y=v=>pad.t+(mx-v)/(mx-mn)*ch,x=i=>pad.l+(i+.5)*(cw/vis.length);
- ctx.font="10px Poppins,sans-serif";ctx.strokeStyle="rgba(255,255,255,.055)";ctx.lineWidth=1;ctx.fillStyle="#71859b";
- for(let v=Math.ceil(mn/10)*10;v<=mx;v+=10){const yy=y(v);ctx.beginPath();ctx.moveTo(pad.l,yy);ctx.lineTo(w-pad.r,yy);ctx.stroke();ctx.fillText(String(v).padStart(2,"0"),7,yy+3)}
- const bw=Math.max(3,Math.min(18,(cw/vis.length)*.45));
- vis.forEach((g,i)=>{
-   const xx=x(i),up=g.close>=g.open,top=y(Math.max(g.open,g.close)),bot=y(Math.min(g.open,g.close));
-   ctx.strokeStyle=up?"#65e6ad":"#ff6b6b";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(xx,y(g.high));ctx.lineTo(xx,y(g.low));ctx.stroke();
-   ctx.fillStyle=up?"#65e6ad":"#ff6b6b";ctx.fillRect(xx-bw/2,top,bw,Math.max(2,bot-top));
-   if(i%Math.max(1,Math.ceil(vis.length/8))===0){ctx.fillStyle="#71859b";ctx.fillText(niceDate(g.end).slice(5),xx-16,h-13)}
- });
- const ma=candleMA(groups,7);
- ctx.strokeStyle="#ffd166";ctx.lineWidth=1.8;ctx.beginPath();
- vis.forEach((g,i)=>{const idx=startIndex+i,yy=y(ma[idx]),xx=x(i);i?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy)});ctx.stroke();
-
- const last=vis[vis.length-1];
- $("candleLastClose").textContent=pad2(last.close);$("candlePrice").textContent=pad2(last.close);
- $("candleOpen").textContent=pad2(last.open);$("candleHigh").textContent=pad2(last.high);$("candleLow").textContent=pad2(last.low);
- $("candleClose").textContent=pad2(last.close);$("candleGroups").textContent=groups.length;
- $("candleAvg").textContent=(groups.reduce((s,g)=>s+g.close,0)/groups.length).toFixed(1);
- $("candleMeta").textContent=`${candleWindow} draws / candle • ${vis.length} visible candles • ${Math.round(candleZoom*100)}% zoom`;
- renderCandleTable(vis.slice(-12).reverse());
-}
-function setCandleZoom(z){
- candleZoom=Math.max(.35,Math.min(4,z));
- const groups=candleGroups(activeData(),candleWindow);
- const maxVisible=Math.max(8,Math.floor(70/candleZoom));
- candlePan=Math.max(0,Math.min(candlePan,Math.max(0,groups.length-maxVisible)));
- const btn=$("candleZoomReset");if(btn)btn.textContent=Math.round(candleZoom*100)+"%";
- drawCandleMarket();
-}
-function renderCandleTable(rows){$("candleTable").innerHTML='<div class="candle-row header"><span>PERIOD</span><span>OPEN</span><span>HIGH</span><span>LOW</span><span>CLOSE</span><span>MOVE</span></div>'+rows.map(g=>{const up=g.close>=g.open,m=g.close-g.open;return `<div class="candle-row"><span>${niceDate(g.start)} → ${niceDate(g.end)}</span><span>${pad2(g.open)}</span><span>${pad2(g.high)}</span><span>${pad2(g.low)}</span><span class="${up?"candle-up":"candle-down"}">${pad2(g.close)}</span><span class="${up?"candle-up":"candle-down"}">${m>0?"+":""}${m}</span></div>`}).join("")}
-document.querySelectorAll("[data-candle-window]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-candle-window]").forEach(x=>x.classList.remove("active"));b.classList.add("active");candleWindow=Number(b.dataset.candleWindow);drawCandleMarket()}));
-$("candleViewAll")?.addEventListener("click",()=>{candleRecentOnly=false;$("candleViewAll").classList.add("active");$("candleViewRecent").classList.remove("active");drawCandleMarket()});
-$("candleViewRecent")?.addEventListener("click",()=>{candleRecentOnly=true;$("candleViewRecent").classList.add("active");$("candleViewAll").classList.remove("active");drawCandleMarket()});
-
-$("candleZoomIn")?.addEventListener("click",()=>setCandleZoom(candleZoom*1.25));
-$("candleZoomOut")?.addEventListener("click",()=>setCandleZoom(candleZoom/1.25));
-$("candleZoomReset")?.addEventListener("click",()=>{candleZoom=1;candlePan=0;setCandleZoom(1)});
-
-(function(){
- const wrap=$("candleCanvasWrap");if(!wrap)return;
- let down=false,lastX=0;
- wrap.addEventListener("wheel",e=>{
-   if(!$("tab-market")?.classList.contains("active"))return;
-   e.preventDefault();
-   setCandleZoom(candleZoom*(e.deltaY<0?1.12:.89));
- },{passive:false});
- wrap.addEventListener("mousedown",e=>{down=true;lastX=e.clientX;wrap.classList.add("dragging")});
- window.addEventListener("mousemove",e=>{
-   if(!down)return;
-   const dx=e.clientX-lastX;lastX=e.clientX;
-   if(Math.abs(dx)<2)return;
-   const groups=candleGroups(activeData(),candleWindow);
-   const visible=Math.max(8,Math.floor(70/candleZoom));
-   const step=Math.max(1,Math.floor(visible/18));
-   candlePan=Math.max(0,Math.min(candlePan+(dx<0?step:-step),Math.max(0,groups.length-visible)));
-   drawCandleMarket();
- });
- window.addEventListener("mouseup",()=>{down=false;wrap.classList.remove("dragging")});
- wrap.addEventListener("dblclick",()=>{candlePan=0;setCandleZoom(1)});
-})();
-
-window.addEventListener("resize",()=>{clearTimeout(window.__candleResize);window.__candleResize=setTimeout(drawCandleMarket,120)});
-
 /* =========================
    EVENTS
    ========================= */
@@ -1181,21 +949,18 @@ document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
  document.querySelectorAll(".tab").forEach(x=>{x.classList.remove("active");x.removeAttribute("aria-current")});
  b.setAttribute("aria-current","true");
  document.querySelectorAll(".tab-content").forEach(x=>x.classList.remove("active"));
- b.classList.add("active");$("tab-"+b.dataset.tab).classList.add("active");if(b.dataset.tab==="market")setTimeout(drawCandleMarket,40);
+ b.classList.add("active");$("tab-"+b.dataset.tab).classList.add("active");
 }));
 $("customRangeForm").addEventListener("submit",applyCustom);
 $("retryLoad").addEventListener("click",()=>fetchData(currentRange));
 $("resetRange").addEventListener("click",()=>applyRange("all"));
-function resetSearchPage(){searchPage=1;renderSearch()}
-$("searchBtn").addEventListener("click",resetSearchPage);
-$("clearSearch").addEventListener("click",()=>{$("searchInput").value="";resetSearchPage();$("searchInput").focus()});
+$("searchBtn").addEventListener("click",renderSearch);
+$("clearSearch").addEventListener("click",()=>{$("searchInput").value="";renderSearch();$("searchInput").focus()});
 $("searchInput").addEventListener("input",event=>{
  event.target.value=event.target.value.replace(/\D/g,"").slice(0,2);
- resetSearchPage();
+ renderSearch();
 });
-$("searchInput").addEventListener("keydown",event=>{if(event.key==="Enter")resetSearchPage()});
-$("searchPrev").addEventListener("click",()=>{searchPage--;renderSearch()});
-$("searchNext").addEventListener("click",()=>{searchPage++;renderSearch()});
+$("searchInput").addEventListener("keydown",event=>{if(event.key==="Enter")renderSearch()});
 $("fullNumberDateSearchBtn").addEventListener("click",searchFullNumberByDate);
 $("fullNumberDateTodayBtn").addEventListener("click",()=>{
   const d=new Date();
@@ -1203,9 +968,6 @@ $("fullNumberDateTodayBtn").addEventListener("click",()=>{
   searchFullNumberByDate();
 });
 $("fullNumberDateSearch").addEventListener("change",searchFullNumberByDate);
-$("exploreBtn").addEventListener("click",()=>explore($("numberExplorerInput").value));
-$("numberExplorerInput").addEventListener("keypress",e=>{if(e.key==="Enter")explore(e.target.value)});
-$("compareBtn").addEventListener("click",compareNumbers);
 
 document.addEventListener("DOMContentLoaded",async()=>{
  logView();
