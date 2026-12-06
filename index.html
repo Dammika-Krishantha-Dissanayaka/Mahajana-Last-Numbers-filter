@@ -13,6 +13,7 @@
 
 <script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-functions-compat.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 
 <style>
@@ -1027,59 +1028,29 @@ function renderAll(){
    VIEW COUNTER
    ========================= */
 function startTodayViews() {
- const formatter = new Intl.DateTimeFormat("en-CA", {
-  timeZone:"Asia/Colombo", year:"numeric", month:"2-digit", day:"2-digit"
- });
+ const getViews = firebase.app().functions("us-central1").httpsCallable("mahajanaViews");
  const numberFormat = new Intl.NumberFormat("en-LK");
- const dateKey = () => {
-  const parts = Object.fromEntries(formatter.formatToParts(new Date()).map(({type,value}) => [type,value]));
-  return `${parts.year}-${parts.month}-${parts.day}`;
- };
- let day = "";
- let unsubscribe;
- let refreshTimer;
- const asCount = value => Number.isSafeInteger(value) && value >= 0 ? value : 0;
- function render(web, app) {
-  $("todayWebViews").textContent = web === null ? "—" : numberFormat.format(web);
-  $("todayAppViews").textContent = app === null ? "—" : numberFormat.format(app);
-  $("todayViews").textContent = web === null ? "—" : numberFormat.format(web + app);
- }
- function updateDay() {
-  const nextDay = dateKey();
-  if (day === nextDay) return;
-  unsubscribe?.();
-  day = nextDay;
-  render(null, null);
-  unsubscribe = db.collection("analytics").doc(day).onSnapshot(snapshot => {
-   if (day !== nextDay) return;
-   const counts = snapshot.data() || {};
-   render(asCount(counts.mahajana_view_web), asCount(counts.mahajana_view_app));
-  }, error => {
-   if (day !== nextDay) return;
-   render(null, null);
+ let pending = false;
+
+ async function refresh(recordView = false) {
+  if (pending) return;
+  pending = true;
+  try {
+   const {data} = await getViews({recordView});
+   $("todayWebViews").textContent = numberFormat.format(data.web);
+   $("todayAppViews").textContent = numberFormat.format(data.app);
+   $("todayViews").textContent = numberFormat.format(data.web + data.app);
+  } catch (error) {
    console.warn("Mahajana view counts unavailable", error);
-  });
+  } finally {
+   pending = false;
+  }
  }
- function resume() {
-  updateDay();
-  if (!refreshTimer) refreshTimer = window.setInterval(updateDay, 15000);
- }
- resume();
- // Count this page opening once. Reading totals does not depend on the write succeeding.
- db.collection("analytics").doc(day)
-  .set({mahajana_view_web:firebase.firestore.FieldValue.increment(1)},{merge:true})
-  .catch(error => console.warn("Mahajana web view was not recorded", error));
- window.addEventListener("pagehide", () => {
-  unsubscribe?.();
-  unsubscribe = undefined;
-  window.clearInterval(refreshTimer);
-  refreshTimer = undefined;
-  day = "";
- });
- window.addEventListener("pageshow", resume);
- document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) updateDay();
- });
+
+ refresh(true);
+ window.setInterval(() => { if (!document.hidden) refresh(); }, 30000);
+ window.addEventListener("pageshow", event => { if (event.persisted) refresh(); });
+ document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
 }
 
 
